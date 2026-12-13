@@ -1,0 +1,6 @@
+name: Handwriting Calculator
+icon: 🧮
+description: Handwritten calculator on UNO Q. Write a whole expression (digits and + − × ÷ =) on the web page; a 15-class CNN (PyTorch -> ONNX) recognizes each symbol on the Linux side, the board calculates the answer and scrolls it on the 8x13 LED matrix via Bridge.
+
+bricks:
+  - arduino:web_ui
